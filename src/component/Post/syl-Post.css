@@ -1,0 +1,18 @@
+.post-header {
+    border: solid 5px blue;
+    width: 40%;
+    height: auto;
+    margin-left: 20%;
+    margin-top: 50px;
+    
+}
+.post-title {
+    color: green;
+    text-align: center;
+}
+.post-body {
+    font-size: 20px;
+    color: purple;
+    text-align: center;
+
+}

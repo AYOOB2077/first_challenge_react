@@ -1,0 +1,21 @@
+.header-button {
+  
+  border: 5px solid #4CAF50; 
+  color: white;
+  text-align: center;
+  text-decoration: none;
+width: 20%;
+margin-left: 65%;
+display: flex;
+flex-wrap: wrap;
+  
+  
+
+}
+.btn{
+background-color: #7116b7; 
+border-radius: 12px;
+font-size: 24px;
+margin: 10px;
+box-shadow: 0 9px #00000040;
+}

@@ -1,0 +1,15 @@
+.header {
+
+    background-color: aqua;
+    height: 80px;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    ;
+    
+
+}
+.header-title {
+    font-size:72px;
+    margin: 0;
+}   
